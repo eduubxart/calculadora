@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"> <!-- Define a codificação para suportar acentos -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Ajusta para telas menores -->
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="style.css"> <!-- Importa o CSS -->
+</head>
+<body>
+    <header class="header">
+        <h1>Calculadora</h1>
+    </header>
+  <!-- Container da calculadora -->
+  <div class="calculator">
+    <!-- Tela da calculadora -->
+    <input type="text" id="display" disabled> <!-- "disabled" impede edição manual -->
+
+    <!-- Botões da calculadora -->
+    <div class="buttons">
+      <!-- Linha 1 -->
+      <button onclick="clearDisplay()">C</button>
+      <button onclick="deleteLast()">DEL</button>
+      <button onclick="appendCharacter('/')">÷</button>
+      <button onclick="appendCharacter('*')">×</button>
+
+      <!-- Linha 2 -->
+      <button onclick="appendCharacter('7')">7</button>
+      <button onclick="appendCharacter('8')">8</button>
+      <button onclick="appendCharacter('9')">9</button>
+      <button onclick="appendCharacter('-')">−</button>
+
+      <!-- Linha 3 -->
+      <button onclick="appendCharacter('4')">4</button>
+      <button onclick="appendCharacter('5')">5</button>
+      <button onclick="appendCharacter('6')">6</button>
+      <button onclick="appendCharacter('+')">+</button>
+
+      <!-- Linha 4 -->
+      <button onclick="appendCharacter('1')">1</button>
+      <button onclick="appendCharacter('2')">2</button>
+      <button onclick="appendCharacter('3')">3</button>
+      <button onclick="calculate()" class="equal">=</button>
+
+      <!-- Linha 5 -->
+      <button onclick="appendCharacter('0')" class="zero">0</button>
+      <button onclick="appendCharacter('.')">.</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script> <!-- Importa o JS -->
+</body>
+</html>
